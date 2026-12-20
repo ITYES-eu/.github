@@ -1,4 +1,4 @@
-<a href="https://ityes.eu/"><img src="./assets/ityes.png" width="72" height="72" alt="ITYES"></a>
+<a href="https://ityes.eu/"><img src="https://raw.githubusercontent.com/ITYES-eu/.github/main/profile/assets/ityes.png" width="72" height="72" alt="ITYES"></a>
 
 # ITYES IT FACTORY
 
