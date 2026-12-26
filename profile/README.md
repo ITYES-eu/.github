@@ -16,6 +16,12 @@ Which projects use a particular component? Connect an AI assistant to a dedicate
 
 [Signed release and setup](https://speclara.com/downloads) · [Verify the release](https://speclara.com/security)
 
+### [Speclara for openDCIM](https://speclara.com/integrations/opendcim-mcp-server)
+
+Can a new chassis fit in an existing rack? Ask an AI agent to check continuous rack space, find equipment and trace network connections. Try it in a read-only Docker lab with synthetic data before discussing a rollout with your team.
+
+[GitHub repository](https://github.com/ITYES-eu/speclara-opendcim-mcp) · [Signed RC1 packages](https://github.com/ITYES-eu/speclara-opendcim-mcp/releases/tag/v2026.12.27-rc1) · [Installation guide](https://speclara.com/integrations/opendcim-mcp-server#install)
+
 ### [YesIQ](https://ityes.eu/yesiq)
 
 Prepare for a sales conversation by exploring a prospect’s public website. See what a visitor can do, where a question remains and what to ask in the first meeting.
