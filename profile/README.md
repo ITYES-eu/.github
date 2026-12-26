@@ -18,7 +18,7 @@ Which projects use a particular component? Connect an AI assistant to a dedicate
 
 ### [Speclara for openDCIM](https://speclara.com/integrations/opendcim-mcp-server)
 
-Can a new chassis fit in an existing rack? Ask an AI agent to check continuous rack space, find equipment and trace network connections. Try it in a read-only Docker lab with synthetic data before discussing a rollout with your team.
+Plan a data center upgrade before you order hardware. Ask an AI agent to identify the equipment assigned to a project, check available capacity and flag power and network connections for review. Try the workflow with synthetic inventory in a read-only Docker lab.
 
 [GitHub repository](https://github.com/ITYES-eu/speclara-opendcim-mcp) · [Signed RC1 packages](https://github.com/ITYES-eu/speclara-opendcim-mcp/releases/tag/v2026.12.27-rc1) · [Installation guide](https://speclara.com/integrations/opendcim-mcp-server#install)
 
